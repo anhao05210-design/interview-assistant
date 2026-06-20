@@ -1,0 +1,7 @@
+node_modules/
+simple-agent/node_modules/
+*.docx
+.env
+.env.*
+.DS_Store
+Thumbs.db
